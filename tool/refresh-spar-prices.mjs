@@ -20,6 +20,8 @@ const verifiedKilo = JSON.parse(
 const perKiloLabel = /\b(?:per|pro|je)\s+kg\b/i;
 let requestGap = 750;
 
+class ProduktweltAccessDenied extends Error {}
+
 function cents(value) {
   if (typeof value !== 'number' || !Number.isFinite(value) || value <= 0) return null;
   const result = Math.round(value * 100);
@@ -82,6 +84,9 @@ async function fetchBatch(retailer, ids) {
     try {
       await delay(requestGap);
       const response = await fetch(url, {signal: AbortSignal.timeout(15000)});
+      if (response.status === 403) {
+        throw new ProduktweltAccessDenied(`Produktwelt denied access to the ${retailer} price feed (HTTP 403).`);
+      }
       if (response.status === 429) {
         const header = response.headers.get('retry-after');
         const seconds = Number(header);
@@ -107,6 +112,7 @@ async function fetchBatch(retailer, ids) {
       }
       break;
     } catch (error) {
+      if (error instanceof ProduktweltAccessDenied) throw error;
       if (attempt === 3) throw new Error(`${retailer} batch failed: ${error.message}`);
       await delay(1000 * (attempt + 1));
     }
@@ -132,20 +138,32 @@ for (const retailer of Object.keys(stores)) {
   }
 }
 
-for (const [index, {retailer, ids}] of batches.entries()) {
-  await fetchBatch(retailer, ids);
-  if ((index + 1) % 50 === 0) {
-    console.log(`Checked ${index + 1} of ${batches.length} SPAR batches`);
+async function refresh() {
+  try {
+    for (const [index, {retailer, ids}] of batches.entries()) {
+      await fetchBatch(retailer, ids);
+      if ((index + 1) % 50 === 0) {
+        console.log(`Checked ${index + 1} of ${batches.length} SPAR batches`);
+      }
+    }
+  } catch (error) {
+    if (!(error instanceof ProduktweltAccessDenied)) throw error;
+    console.error(error.message);
+    process.exitCode = 77;
+    return;
   }
+
+  for (const retailer of Object.keys(stores)) {
+    const count = Object.keys(products[retailer]).length;
+    if (count < catalog[retailer].length * 0.5) {
+      throw new Error(`Produktwelt returned current prices for only ${count} ${retailer} articles`);
+    }
+    console.log(`${retailer}: verified ${count} of ${catalog[retailer].length} article prices`);
+  }
+
+  await mkdir(dirname(output), {recursive: true});
+  await writeFile(output + '.tmp', JSON.stringify({checkedAt, products}) + '\n');
+  await rename(output + '.tmp', output);
 }
 
-for (const retailer of Object.keys(stores)) {
-  const count = Object.keys(products[retailer]).length;
-  if (count < catalog[retailer].length * 0.5) {
-    throw new Error(`Produktwelt returned current prices for only ${count} ${retailer} articles`);
-  }
-  console.log(`${retailer}: verified ${count} of ${catalog[retailer].length} article prices`);
-}
-await mkdir(dirname(output), {recursive: true});
-await writeFile(output + '.tmp', JSON.stringify({checkedAt, products}) + '\n');
-await rename(output + '.tmp', output);
+await refresh();

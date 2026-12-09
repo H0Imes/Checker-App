@@ -21,8 +21,21 @@ jobs:
         with:
           persist-credentials: false
       - name: Fetch current Produktwelt prices
-        run: node tool/refresh-spar-prices.mjs release/spar-prices.json
+        id: fetch
+        run: |
+          if node tool/refresh-spar-prices.mjs release/spar-prices.json; then
+            echo 'publish=true' >> "$GITHUB_OUTPUT"
+          else
+            status=$?
+            if [ "$status" -ne 77 ] || [ ! -s release/spar-prices.json ]; then
+              exit "$status"
+            fi
+            message='SPAR Produktwelt denied access (HTTP 403). Kept the previous feed without refreshing its prices.'
+            echo "::warning::$message"
+            echo "$message" >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Publish the price feed
+        if: steps.fetch.outputs.publish == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
