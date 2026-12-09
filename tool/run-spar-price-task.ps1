@@ -26,13 +26,16 @@ if ($Install) {
     $action = New-ScheduledTaskAction -Execute (Join-Path $PSHOME 'powershell.exe') `
         -Argument "-NoProfile -NonInteractive -ExecutionPolicy RemoteSigned -File `"$script`" -GitHubPath `"$github`"" `
         -WorkingDirectory $state
-    $trigger = New-ScheduledTaskTrigger -Daily -At '07:15'
+    $user = [Security.Principal.WindowsIdentity]::GetCurrent().Name
+    $triggers = @(
+        (New-ScheduledTaskTrigger -Daily -At '07:15')
+        (New-ScheduledTaskTrigger -AtLogOn -User $user)
+    )
     $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -MultipleInstances IgnoreNew `
         -RunOnlyIfNetworkAvailable -RestartCount 3 -RestartInterval (New-TimeSpan -Minutes 30) `
         -ExecutionTimeLimit (New-TimeSpan -Hours 4)
-    $principal = New-ScheduledTaskPrincipal -UserId ([Security.Principal.WindowsIdentity]::GetCurrent().Name) `
-        -LogonType Interactive -RunLevel Limited
-    Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger `
+    $principal = New-ScheduledTaskPrincipal -UserId $user -LogonType Interactive -RunLevel Limited
+    Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $triggers `
         -Settings $settings -Principal $principal -Force | Out-Null
     Write-Output "Installed $taskName. Log: $(Join-Path $state 'last-run.log')"
     return
@@ -42,10 +45,10 @@ $env:CHECKER_GH_PATH = $GitHubPath
 $node = Join-Path $PSScriptRoot 'node.exe'
 $publisher = Join-Path $PSScriptRoot 'publish-spar-prices.mjs'
 $log = Join-Path $PSScriptRoot 'last-run.log'
-"Started $(Get-Date -Format o)" | Set-Content -LiteralPath $log
+"Started $(Get-Date -Format o)" | Set-Content -LiteralPath $log -Encoding Unicode
 # Capture native stderr in the log while preserving the node process exit code.
 $ErrorActionPreference = 'Continue'
 & $node $publisher *>> $log
 $status = $LASTEXITCODE
-"Finished $(Get-Date -Format o) with exit $status" | Add-Content -LiteralPath $log
+"Finished $(Get-Date -Format o) with exit $status" | Add-Content -LiteralPath $log -Encoding Unicode
 exit $status
