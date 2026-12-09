@@ -46,9 +46,21 @@ $node = Join-Path $PSScriptRoot 'node.exe'
 $publisher = Join-Path $PSScriptRoot 'publish-spar-prices.mjs'
 $log = Join-Path $PSScriptRoot 'last-run.log'
 "Started $(Get-Date -Format o)" | Set-Content -LiteralPath $log -Encoding Unicode
-# Capture native stderr in the log while preserving the node process exit code.
-$ErrorActionPreference = 'Continue'
-& $node $publisher *>> $log
-$status = $LASTEXITCODE
+# The catalog scan can outlast the PC's idle timeout. Hold the request while it runs.
+Add-Type -Name RefreshPower -Namespace Checker -MemberDefinition @'
+[System.Runtime.InteropServices.DllImport("kernel32.dll")]
+public static extern uint SetThreadExecutionState(uint flags);
+'@
+$continuous = [uint32]2147483648
+$systemRequired = [uint32]1
+$awake = [Checker.RefreshPower]::SetThreadExecutionState($continuous -bor $systemRequired)
+try {
+    # Capture native stderr in the log while preserving the node process exit code.
+    $ErrorActionPreference = 'Continue'
+    & $node $publisher *>> $log
+    $status = $LASTEXITCODE
+} finally {
+    if ($awake) { [void][Checker.RefreshPower]::SetThreadExecutionState($continuous) }
+}
 "Finished $(Get-Date -Format o) with exit $status" | Add-Content -LiteralPath $log -Encoding Unicode
 exit $status
