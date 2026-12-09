@@ -4,6 +4,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 
 const output = process.argv[2] ?? 'release/spar-prices.json';
 const catalogPath = process.argv[3] ?? 'tool/spar-price-articles.json';
+const verifiedKiloPath = process.argv[4] ?? new URL('./spar-verified-kilo.json', import.meta.url);
 const catalog = JSON.parse(await readFile(catalogPath, 'utf8'));
 const endpoint = 'https://api-scp.spar-ics.com/ecom/pw/v1/search/v1/search';
 const stores = {spar: '5326', interspar: '8900'};
@@ -14,11 +15,10 @@ const chunkSize = 32;
 const products = {spar: {}, interspar: {}};
 const catalogKilo = new Set(catalog.byKilo ?? []);
 const produceKilo = new Set(catalog.produceByKilo ?? []);
-const verifiedKilo = JSON.parse(
-  await readFile(new URL('./spar-verified-kilo.json', import.meta.url), 'utf8'),
-);
+const verifiedKilo = JSON.parse(await readFile(verifiedKiloPath, 'utf8'));
 const perKiloLabel = /\b(?:per|pro|je)\s+kg\b/i;
-let requestGap = 750;
+// Produktwelt rate-limits sustained requests. Pace the daily catalog scan.
+let requestGap = 4000;
 
 class ProduktweltAccessDenied extends Error {}
 
