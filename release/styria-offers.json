@@ -1,148 +1,451 @@
 {
   "region": "AT-6",
-  "checkedAt": "2026-12-09T19:02:59.203598+00:00",
+  "checkedAt": "2026-12-10T20:57:47.852565+00:00",
   "complete": false,
   "offers": [
     {
       "retailer": "billa",
-      "name": "Aptamil Folgemilch",
-      "cents": 1799,
-      "from": "2026-12-08",
-      "until": "2026-12-09",
-      "source": "https://view.publitas.com/billa-at/billa_fb_kw49_2026_steiermark/page/17",
+      "name": "Appenzeller Fondue",
+      "cents": 499,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/8",
       "automatic": true,
-      "pack": "800 g",
-      "unit": "22,49 €/kg",
+      "pack": "400 g",
+      "unit": "12,47 €/kg",
       "excludedDays": [
-        "2026-12-08"
+        "2026-12-13"
       ]
     },
     {
       "retailer": "billa",
-      "name": "Elvital Shampoo od. Spülung",
-      "cents": 738,
-      "from": "2026-12-08",
-      "until": "2026-12-09",
-      "source": "https://view.publitas.com/billa-at/billa_fb_kw49_2026_steiermark/page/17",
+      "name": "BILLA GENUSSWELT Coppa di Parma",
+      "cents": 798,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/5",
+      "automatic": true,
+      "pack": "90 g",
+      "quantity": 2,
+      "condition": "Ab 2 Stück",
+      "unit": "44,33 €/kg",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "BILLA GENUSSWELT Norwegischer Räucherlachs",
+      "cents": 799,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/4",
+      "automatic": true,
+      "pack": "100 g",
+      "quantity": 2,
+      "condition": "Ab 2 Stück",
+      "unit": "39,90 €/kg",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "BILLA GENUSSWELT Prosciutto San Daniele",
+      "cents": 449,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/5",
+      "automatic": true,
+      "pack": "80 g",
+      "unit": "56,12 €/kg",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Baileys div. Sorten",
+      "cents": 1199,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/17",
+      "automatic": true,
+      "pack": "0,5–0,7 l",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Dove Deo Spray",
+      "cents": 239,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/19",
+      "automatic": true,
+      "pack": "150 ml",
+      "unit": "15,93 €/l",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Dove Dusche",
+      "cents": 199,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/19",
+      "automatic": true,
+      "pack": "250 ml",
+      "unit": "7,96 €/l",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Ehrmann High Protein Pudding",
+      "cents": 298,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/14",
+      "automatic": true,
+      "quantity": 3,
+      "condition": "Ab 3 Stück",
+      "unit": "4,95 €/kg",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Freixenet Carta Dry oder Carta Rosé Dry",
+      "cents": 999,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/17",
+      "automatic": true,
+      "pack": "0,75 l",
+      "quantity": 2,
+      "condition": "Ab 2 Stück",
+      "unit": "6,65 €/l",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Gordon's Alcohol Free",
+      "cents": 979,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/17",
+      "automatic": true,
+      "pack": "0,7 l",
+      "unit": "13,99 €/l",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Haubis Karottenbrot",
+      "cents": 369,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/10",
+      "automatic": true,
+      "pack": "500 g",
+      "unit": "7,38 €/kg",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Kit Kat Chunky",
+      "cents": 598,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/15",
+      "automatic": true,
+      "pack": "160–168 g",
+      "quantity": 2,
+      "condition": "Ab 2 Stück",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Loidl Salami Selektion",
+      "cents": 598,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/7",
+      "automatic": true,
+      "pack": "180 g",
+      "quantity": 2,
+      "condition": "Ab 2 Stück",
+      "unit": "16,61 €/kg",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Lorenz Crunchips",
+      "cents": 398,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/15",
+      "automatic": true,
+      "pack": "130–150 g",
+      "quantity": 2,
+      "condition": "Ab 2 Stück",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Martini Asti Spumante DOCG oder Prosecco DOC",
+      "cents": 1398,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/17",
+      "automatic": true,
+      "pack": "0,75 l",
+      "quantity": 2,
+      "condition": "Ab 2 Stück",
+      "unit": "9,32 €/l",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Mionetto Spumante Prosecco DOC Brut oder Prosecco Rosé DOC",
+      "cents": 1399,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/17",
+      "automatic": true,
+      "pack": "0,75 l",
+      "quantity": 2,
+      "condition": "Ab 2 Stück",
+      "unit": "9,32 €/l",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Omis Gulasch vom Almo Rind",
+      "cents": 898,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/13",
+      "automatic": true,
+      "pack": "330 g",
+      "quantity": 2,
+      "condition": "Ab 2 Stück",
+      "unit": "13,61 €/kg",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Omis Kaspressknödel",
+      "cents": 449,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/13",
+      "automatic": true,
+      "pack": "360 g",
+      "unit": "12,47 €/kg",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Omis Specklinsen mit Serviettenknödel",
+      "cents": 698,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/13",
+      "automatic": true,
+      "pack": "350 g",
+      "quantity": 2,
+      "condition": "Ab 2 Stück",
+      "unit": "9,97 €/kg",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Puntigamer",
+      "cents": 594,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/17",
+      "automatic": true,
+      "pack": "0,5 l",
+      "unit": "1,98 €/l",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Puntigamer Bier",
+      "cents": 1656,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/16",
+      "automatic": true,
+      "pack": "0,5 l",
+      "quantity": 24,
+      "condition": "Ab 24 Stück",
+      "unit": "1,38 €/l",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Rama Cremefine",
+      "cents": 178,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/14",
       "automatic": true,
       "pack": "200–250 ml",
       "quantity": 2,
       "condition": "Ab 2 Stück",
       "excludedDays": [
-        "2026-12-08"
+        "2026-12-13"
       ]
     },
     {
       "retailer": "billa",
-      "name": "Emmi Raclette Scheiben",
-      "cents": 499,
-      "from": "2026-12-08",
-      "until": "2026-12-09",
-      "source": "https://view.publitas.com/billa-at/billa_fb_kw49_2026_steiermark/page/5",
+      "name": "Seeberger Walnusskerne, Mandeln geröstet oder Nusskernmischung",
+      "cents": 798,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/15",
       "automatic": true,
-      "pack": "300 g",
-      "unit": "16,63 €/kg",
-      "excludedDays": [
-        "2026-12-08"
-      ]
-    },
-    {
-      "retailer": "billa",
-      "name": "Eristoff Vodka",
-      "cents": 1498,
-      "from": "2026-12-03",
-      "until": "2026-12-09",
-      "source": "https://view.publitas.com/billa-at/billa_fb_kw49_2026_steiermark/page/18",
-      "automatic": true,
-      "pack": "0,7 Liter",
+      "pack": "150–200 g",
       "quantity": 2,
       "condition": "Ab 2 Stück",
-      "unit": "10,70 €/l",
       "excludedDays": [
-        "2026-12-06",
-        "2026-12-08"
+        "2026-12-13"
       ]
     },
     {
       "retailer": "billa",
-      "name": "Marlenka Honigtorte",
-      "cents": 999,
-      "from": "2026-12-08",
-      "until": "2026-12-09",
-      "source": "https://view.publitas.com/billa-at/billa_fb_kw49_2026_steiermark/page/13",
+      "name": "Softis Taschentücher",
+      "cents": 449,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/19",
       "automatic": true,
-      "pack": "800 g",
-      "unit": "12,49 €/kg",
       "excludedDays": [
-        "2026-12-08"
+        "2026-12-13"
       ]
     },
     {
       "retailer": "billa",
-      "name": "Montelliana Prosecco Frizzante DOC",
-      "cents": 899,
-      "from": "2026-12-03",
-      "until": "2026-12-09",
-      "source": "https://view.publitas.com/billa-at/billa_fb_kw49_2026_steiermark/page/16",
+      "name": "Steininger Grüner Veltliner Kamptal DAC",
+      "cents": 799,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/17",
       "automatic": true,
-      "pack": "0,75 Liter",
+      "pack": "0,75 l",
+      "unit": "10,65 €/l",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Stock Bewährte Tradition",
+      "cents": 1998,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/17",
+      "automatic": true,
+      "pack": "1 l",
       "quantity": 2,
       "condition": "Ab 2 Stück",
-      "unit": "5,99 €/l",
+      "unit": "9,99 €/l",
       "excludedDays": [
-        "2026-12-06",
-        "2026-12-08"
+        "2026-12-13"
       ]
     },
     {
       "retailer": "billa",
-      "name": "Rauch Yippy Party",
-      "cents": 598,
-      "from": "2026-12-08",
-      "until": "2026-12-09",
-      "source": "https://view.publitas.com/billa-at/billa_fb_kw49_2026_steiermark/page/16",
+      "name": "Stolichnaya Vodka",
+      "cents": 1049,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/17",
       "automatic": true,
-      "pack": "0,75 Liter",
+      "pack": "0,7 l",
+      "unit": "14,99 €/l",
+      "excludedDays": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "retailer": "billa",
+      "name": "Wegenstein Null Komma Riesling oder Rosé alkoholfrei",
+      "cents": 1398,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://view.publitas.com/billa-at/billa_fb_kw50_2026_steiermark/page/17",
+      "automatic": true,
+      "pack": "0,75 l",
       "quantity": 2,
       "condition": "Ab 2 Stück",
-      "unit": "3,99 €/l",
+      "unit": "9,32 €/l",
       "excludedDays": [
-        "2026-12-08"
-      ]
-    },
-    {
-      "retailer": "billa",
-      "name": "Sirius Camembert",
-      "cents": 299,
-      "from": "2026-12-03",
-      "until": "2026-12-09",
-      "source": "https://view.publitas.com/billa-at/billa_fb_kw49_2026_steiermark/page/5",
-      "automatic": true,
-      "pack": "300 g",
-      "unit": "9,97 €/kg",
-      "excludedDays": [
-        "2026-12-06",
-        "2026-12-08"
+        "2026-12-13"
       ]
     },
     {
       "retailer": "spar",
-      "name": "Axe Deospray",
-      "cents": 598,
-      "from": "2026-12-09",
+      "name": "ZESPRI Kiwi Gold",
+      "cents": 299,
+      "from": "2026-12-10",
+      "until": "2026-12-12",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#16",
+      "automatic": true
+    },
+    {
+      "retailer": "spar",
+      "name": "Allacher Cuvée Heideboden",
+      "cents": 3594,
+      "from": "2026-12-10",
       "until": "2026-12-16",
-      "source": "https://flugblatt.spar.at/steiermark/spar/261203-1-flugblatt-kw-49/#19",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#12",
       "automatic": true,
-      "pack": "150 ml",
-      "quantity": 2,
-      "condition": "Ab 2 Stück",
-      "unit": "19,93 €/l"
+      "pack": "0,75 Liter",
+      "quantity": 6,
+      "condition": "Ab 6 Stück",
+      "unit": "7,99 €/l"
     },
     {
       "retailer": "spar",
       "name": "Blue Star Spülkastenwürfel",
       "cents": 698,
-      "from": "2026-12-09",
+      "from": "2026-12-10",
       "until": "2026-12-16",
       "source": "https://flugblatt.spar.at/steiermark/spar/261203-1-flugblatt-kw-49/#19",
       "automatic": true,
@@ -165,11 +468,22 @@
     },
     {
       "retailer": "spar",
-      "name": "Coca-Cola Limonaden",
-      "cents": 1668,
-      "from": "2026-12-03",
+      "name": "Campari Bitter",
+      "cents": 1449,
+      "from": "2026-12-10",
       "until": "2026-12-16",
-      "source": "https://flugblatt.spar.at/steiermark/spar/261203-1-flugblatt-kw-49/#5",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#10",
+      "automatic": true,
+      "pack": "0,7 Liter",
+      "unit": "20,70 €/l"
+    },
+    {
+      "retailer": "spar",
+      "name": "Coca-Cola Limonaden",
+      "cents": 1656,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#10",
       "automatic": true,
       "pack": "0,33 Liter",
       "quantity": 24,
@@ -178,14 +492,38 @@
     },
     {
       "retailer": "spar",
-      "name": "DESPAR Mascarpone",
-      "cents": 349,
-      "from": "2026-12-09",
+      "name": "Danone Activia Joghurt",
+      "cents": 398,
+      "from": "2026-12-10",
       "until": "2026-12-16",
-      "source": "https://flugblatt.spar.at/steiermark/spar/261203-1-flugblatt-kw-49/#10",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#11",
       "automatic": true,
-      "pack": "500 g",
-      "unit": "6,98 €/kg"
+      "pack": "115 g",
+      "quantity": 2,
+      "condition": "Ab 2 Stück",
+      "unit": "4,33 €/kg"
+    },
+    {
+      "retailer": "spar",
+      "name": "Despar Premium Olio extra vergine di Oliva",
+      "cents": 1299,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#5",
+      "automatic": true,
+      "pack": "0,75 Liter",
+      "unit": "17,32 €/l"
+    },
+    {
+      "retailer": "spar",
+      "name": "Frivissa Frittieröl",
+      "cents": 799,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#15",
+      "automatic": true,
+      "pack": "2 Liter",
+      "unit": "4,00 €/l"
     },
     {
       "retailer": "spar",
@@ -203,7 +541,7 @@
       "retailer": "spar",
       "name": "Heinz Grillsaucen",
       "cents": 199,
-      "from": "2026-12-09",
+      "from": "2026-12-10",
       "until": "2026-12-16",
       "source": "https://flugblatt.spar.at/steiermark/spar/261203-1-flugblatt-kw-49/#7",
       "automatic": true,
@@ -212,20 +550,31 @@
     },
     {
       "retailer": "spar",
-      "name": "Keringer St. Laurent Commander",
-      "cents": 999,
-      "from": "2026-12-09",
+      "name": "Kuner Sauce",
+      "cents": 199,
+      "from": "2026-12-10",
       "until": "2026-12-16",
-      "source": "https://flugblatt.spar.at/steiermark/spar/261203-1-flugblatt-kw-49/#15",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#15",
+      "automatic": true,
+      "pack": "250 ml",
+      "unit": "7,96 €/l"
+    },
+    {
+      "retailer": "spar",
+      "name": "Lillet Rosé oder Blanc",
+      "cents": 1299,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#13",
       "automatic": true,
       "pack": "0,75 Liter",
-      "unit": "13,32 €/l"
+      "unit": "17,32 €/l"
     },
     {
       "retailer": "spar",
       "name": "Listerine Mundspülung",
       "cents": 738,
-      "from": "2026-12-09",
+      "from": "2026-12-10",
       "until": "2026-12-16",
       "source": "https://flugblatt.spar.at/steiermark/spar/261203-1-flugblatt-kw-49/#19",
       "automatic": true,
@@ -236,9 +585,20 @@
     },
     {
       "retailer": "spar",
+      "name": "Martini Asti Spumante",
+      "cents": 699,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#13",
+      "automatic": true,
+      "pack": "0,75 Liter",
+      "unit": "9,32 €/l"
+    },
+    {
+      "retailer": "spar",
       "name": "Mazola Maiskeimöl",
       "cents": 798,
-      "from": "2026-12-09",
+      "from": "2026-12-10",
       "until": "2026-12-16",
       "source": "https://flugblatt.spar.at/steiermark/spar/261203-1-flugblatt-kw-49/#6",
       "automatic": true,
@@ -251,7 +611,7 @@
       "retailer": "spar",
       "name": "Murauer Märzen",
       "cents": 1780,
-      "from": "2026-12-09",
+      "from": "2026-12-10",
       "until": "2026-12-16",
       "source": "https://flugblatt.spar.at/steiermark/spar/261203-1-flugblatt-kw-49/#14",
       "automatic": true
@@ -260,7 +620,7 @@
       "retailer": "spar",
       "name": "Pantene Shampoo",
       "cents": 798,
-      "from": "2026-12-09",
+      "from": "2026-12-10",
       "until": "2026-12-16",
       "source": "https://flugblatt.spar.at/steiermark/spar/261203-1-flugblatt-kw-49/#19",
       "automatic": true,
@@ -271,9 +631,59 @@
     },
     {
       "retailer": "spar",
+      "name": "ProteinM Topfenriegel",
+      "cents": 249,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#6",
+      "automatic": true,
+      "pack": "40 g",
+      "quantity": 2,
+      "condition": "Ab 2 Stück",
+      "unit": "10,33 €/kg"
+    },
+    {
+      "retailer": "spar",
+      "name": "Rama Cremefine zum Kochen oder Aufschlagen",
+      "cents": 290,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#14",
+      "automatic": true,
+      "pack": "250 ml",
+      "quantity": 3,
+      "condition": "Ab 3 Stück",
+      "unit": "3,84 €/l"
+    },
+    {
+      "retailer": "spar",
+      "name": "Ruben's Pistaziencreme creamy",
+      "cents": 279,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#15",
+      "automatic": true,
+      "pack": "180 g",
+      "unit": "15,50 €/kg"
+    },
+    {
+      "retailer": "spar",
+      "name": "S-Budget Energy Drink",
+      "cents": 696,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#13",
+      "automatic": true,
+      "pack": "0,25 Liter",
+      "quantity": 24,
+      "condition": "Ab 24 Stück",
+      "unit": "1,16 €/l"
+    },
+    {
+      "retailer": "spar",
       "name": "SPAR Feinstes Geflügel Hendl-Filetschnitzel",
       "cents": 569,
-      "from": "2026-12-09",
+      "from": "2026-12-10",
       "until": "2026-12-16",
       "source": "https://flugblatt.spar.at/steiermark/spar/261203-1-flugblatt-kw-49/#1",
       "automatic": true,
@@ -284,7 +694,7 @@
       "retailer": "spar",
       "name": "SPAR Laugencroissant",
       "cents": 158,
-      "from": "2026-12-09",
+      "from": "2026-12-10",
       "until": "2026-12-16",
       "source": "https://flugblatt.spar.at/steiermark/spar/261203-1-flugblatt-kw-49/#11",
       "automatic": true,
@@ -295,7 +705,7 @@
       "retailer": "spar",
       "name": "SPAR Mineralwasser",
       "cents": 234,
-      "from": "2026-12-09",
+      "from": "2026-12-10",
       "until": "2026-12-16",
       "source": "https://flugblatt.spar.at/steiermark/spar/261203-1-flugblatt-kw-49/#4",
       "automatic": true,
@@ -306,9 +716,30 @@
     },
     {
       "retailer": "spar",
+      "name": "SPAR Mini Krapfen",
+      "cents": 299,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#7",
+      "automatic": true,
+      "pack": "240 g",
+      "unit": "12,46 €/kg"
+    },
+    {
+      "retailer": "spar",
+      "name": "SPAR enjoy by NENI Salate",
+      "cents": 199,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "source": "https://flugblatt.spar.at/steiermark/spar/261210-1-flugblatt-kw-50/#8",
+      "automatic": true,
+      "pack": "190–225 g"
+    },
+    {
+      "retailer": "spar",
       "name": "Tegernseer Hell",
       "cents": 1980,
-      "from": "2026-12-09",
+      "from": "2026-12-10",
       "until": "2026-12-16",
       "source": "https://flugblatt.spar.at/steiermark/spar/261203-1-flugblatt-kw-49/#14",
       "automatic": true,
